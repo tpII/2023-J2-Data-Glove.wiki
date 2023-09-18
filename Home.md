@@ -1,0 +1,16 @@
+# 2023-J2-Data-Glove wiki
+
+## Septiembre
+### 14/09/2023
+Se recibieron los materiales:
+* WeMos D1 R2
+* MPU 6050
+* 2 Potenciómetros
+* 6 Cables macho-hembra
+
+***
+
+### 18/09/2023
+* Se creó el proyecto en PlatformIO
+* Prueba del funcionamiento de WeMos D1 R2 a través del programa Blinky.
+* Prueba del funcionamiento de MPU6050 con un código de ejemplo.

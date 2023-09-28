@@ -15,6 +15,14 @@ Se recibieron los materiales:
 * Prueba del funcionamiento de WeMos D1 R2 a través del programa Blinky.
 * Prueba del funcionamiento de MPU6050 con un código de ejemplo.
 
+***
+
+### 22/09/2023
+* Investigación acerca de la creación del servidor web
+* Investigación sobre el desarrollo de APIs con NodeJS
+
+***
+
 ### 23/09/2023
 * Investigación sobre el MPU, comunicación I2C, filtro de Kalman.
 * Investigación sobre Cuaterniones y operaciones entre ellos.

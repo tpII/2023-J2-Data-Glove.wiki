@@ -14,3 +14,8 @@ Se recibieron los materiales:
 * Se creó el proyecto en PlatformIO
 * Prueba del funcionamiento de WeMos D1 R2 a través del programa Blinky.
 * Prueba del funcionamiento de MPU6050 con un código de ejemplo.
+
+### 23/09/2023
+* Investigación sobre el MPU, comunicación I2C, filtro de Kalman.
+* Investigación sobre Cuaterniones y operaciones entre ellos.
+* Investigación de librerías para el manejo de MPU. 

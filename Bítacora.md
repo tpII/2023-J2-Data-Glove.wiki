@@ -20,6 +20,8 @@ Se recibieron los materiales:
 ### 22/09/2023
 * Investigación acerca de la creación del servidor web
 * Investigación sobre el desarrollo de APIs con NodeJS
+* Investigación sobre la interfaz gráfica
+* Investigación con la librería Three.js para la creación de figuras 3D interactivas
 
 ***
 

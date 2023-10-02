@@ -29,3 +29,12 @@ Se recibieron los materiales:
 * Investigación sobre el MPU, comunicación I2C, filtro de Kalman.
 * Investigación sobre Cuaterniones y operaciones entre ellos.
 * Investigación de librerías para el manejo de MPU. 
+
+***
+
+### 2/10/2023
+* Desarrollo del código para iniciar servidor web y atender peticiones
+* Lectura de datos crudos de aceleración y rotación del MPU6050
+* Desarrollo de un socket para poder comunicar el servidor web con el objeto 3D (que vivirá en el navegador)}
+
+***

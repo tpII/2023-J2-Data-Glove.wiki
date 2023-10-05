@@ -36,6 +36,7 @@ Se recibieron los materiales:
 * Desarrollo del código para iniciar servidor web y atender peticiones
 * Lectura de datos crudos de aceleración y rotación del MPU6050
 * Desarrollo de un socket para poder comunicar el servidor web con el objeto 3D (que vivirá en el navegador)
+* Elaboración del informe de avance 1
 
 ***
 
@@ -48,3 +49,4 @@ Se recibieron los materiales:
 ### 5/10/2023
 * Cambios en el codigo de la interfaz grafica, la conversion de los angulos ahora se hace en el server
 * Prueba de la webapp utilizando Postman para simular el envio de requests con datos de rotación
+* Finalización del informe de avance 1

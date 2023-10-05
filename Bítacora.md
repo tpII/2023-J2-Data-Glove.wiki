@@ -41,7 +41,7 @@ Se recibieron los materiales:
 
 ### 3/10/2023
 * Desarrollo del código para la interfaz gráfica, la cual contiene una figura 3D y muestra los angulos recibidos
-* Comunicación entre el server y la interfaz para la recepción de los angulos de rotación
+* Comunicación entre el server y la interfaz para la recepción de los angulos de rotación mediante WebSocket
 
 ***
 

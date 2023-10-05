@@ -38,3 +38,13 @@ Se recibieron los materiales:
 * Desarrollo de un socket para poder comunicar el servidor web con el objeto 3D (que vivirá en el navegador)
 
 ***
+
+### 3/10/2023
+* Desarrollo del código para la interfaz gráfica, la cual contiene una figura 3D y muestra los angulos recibidos
+* Comunicación entre el server y la interfaz para la recepción de los angulos de rotación
+
+***
+
+### 5/10/2023
+* Cambios en el codigo de la interfaz grafica, la conversion de los angulos ahora se hace en el server
+* Prueba de la webapp utilizando Postman para simular el envio de requests con datos de rotación

@@ -50,3 +50,8 @@ Se recibieron los materiales:
 * Cambios en el codigo de la interfaz grafica, la conversion de los angulos ahora se hace en el server
 * Prueba de la webapp utilizando Postman para simular el envio de requests con datos de rotación
 * Finalización del informe de avance 1
+
+***
+
+### 12/10/2023
+* Planning del desarrollo hasta el segundo informe de avance

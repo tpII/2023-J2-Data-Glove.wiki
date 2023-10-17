@@ -55,3 +55,6 @@ Se recibieron los materiales:
 
 ### 12/10/2023
 * Planning del desarrollo hasta el segundo informe de avance
+
+### 16/10/2023
+* Instalación de librería Adafruit_MPU6050 para la lectura de datos del sensor

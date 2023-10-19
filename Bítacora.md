@@ -60,3 +60,12 @@ Se recibieron los materiales:
 
 ### 16/10/2023
 * Instalación de librería Adafruit_MPU6050 para la lectura de datos del sensor
+
+***
+
+### 19/10/2023
+* Analisis de como seguir con el filtro para el MPU (freeRTO, filtro, cuaternion)
+* Decisiones de diseño estructural
+* Consulta presencial
+
+***

@@ -69,3 +69,7 @@ Se recibieron los materiales:
 * Consulta presencial
 
 ***
+
+### 21/10/2023
+* Inserción del código del filtro 
+* Escritura del archivo de cabecera del filtro

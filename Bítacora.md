@@ -86,3 +86,8 @@ Se recibieron los materiales:
 ### 6/11/2023
 * Diseño del esquemático para el informe de avance
 * Escritura del informe de avance 2
+
+***
+
+### 9/11/2023
+* Finalización de la escritura del informe de avance 2

@@ -74,11 +74,15 @@ Se recibieron los materiales:
 * Inserción del código del filtro 
 * Escritura del archivo de cabecera del filtro
 
+***
+
 ### 2/11/2023
 * Implementación final del filtro
 * Primera integración de las partes del proyecto
 * Inicio de la escritura del informe de avance 2
 
+***
+
 ### 6/11/2023
 * Diseño del esquemático para el informe de avance
-* Escritura del informe de avance
+* Escritura del informe de avance 2

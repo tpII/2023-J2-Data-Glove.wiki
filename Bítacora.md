@@ -91,3 +91,7 @@ Se recibieron los materiales:
 
 ### 9/11/2023
 * Finalización de la escritura del informe de avance 2
+
+### 16/11/2023
+* Rediseño de la vista del webserver
+* Solución del problema de la conexión wifi. 

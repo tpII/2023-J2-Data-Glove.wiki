@@ -97,3 +97,9 @@ Se recibieron los materiales:
 ### 16/11/2023
 * Rediseño de la vista del webserver
 * Solución del problema de la conexión wifi. 
+
+***
+
+### 17/11/2023
+* Reestructuración del código del Firmware
+* Merge a master de la comunicación WiFi

@@ -103,3 +103,11 @@ Se recibieron los materiales:
 ### 17/11/2023
 * Reestructuración del código del Firmware
 * Merge a master de la comunicación WiFi
+
+***
+### 28/11/2023
+* Empezar escritura del informe final
+
+***
+### 1/12/2023
+* Corrección de ejes del MPU

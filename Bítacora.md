@@ -116,3 +116,8 @@ Se recibieron los materiales:
 ***
 ### 1/12/2023
 * Corrección de ejes del MPU
+
+***
+### 2/12/2023
+* Correción del memory leak
+* Integración del potenciómetro en el sistema

@@ -116,8 +116,12 @@ Se recibieron los materiales:
 ***
 ### 1/12/2023
 * Corrección de ejes del MPU
+* Diseño de la impresión 3D para el Wemos
 
 ***
 ### 2/12/2023
 * Correción del memory leak
 * Integración del potenciómetro en el sistema
+* Diseño de la impresión 3D para el MPU
+* Cambio en el evento del potenciómetro de otra figura al ancho de la misma
+* Corrección del parámetro Beta del filtro

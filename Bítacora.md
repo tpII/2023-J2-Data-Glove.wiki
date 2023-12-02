@@ -105,6 +105,11 @@ Se recibieron los materiales:
 * Merge a master de la comunicación WiFi
 
 ***
+### 24/11/2023
+* Agregar botón para cambiar escenas
+* Cambios en la interfaz gráfica
+
+***
 ### 28/11/2023
 * Empezar escritura del informe final
 
